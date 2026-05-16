@@ -103,7 +103,7 @@ MongoDB (Local setup or MongoDB Atlas)
 
 1. Clone the Repository:
 
-    git clone https://github.com/SaitejaGoshika/Food_Delivery_Application.git
+    git clone [https://github.com/SaitejaGoshika/Food_Delivery_Application](https://github.com/SaitejaGoshika/FOOD-DELIVERY-APPLICATION-MAIN).git
   
     cd Food_Delivery_Application
 
